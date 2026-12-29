@@ -1,3 +1,31 @@
+![Ovia Inc — the nanolize banner, from the upstream repository](docs/assets/readme/hero/banner-v3.svg)
+
+# Ovia Inc — Nanolize fork
+
+**Fork note.** This repository is a fork of [NVlabs/nanolize](https://github.com/NVlabs/nanolize), held in the Ovia Inc collection for the media production and skills lanes. Upstream credit stays with NVlabs and the nanolize contributors. Licence: Apache 2.0, preserved from upstream for nanolize and the nano code2video harness; bundled third-party assets retain the terms listed in the upstream NOTICE files.
+
+OVIA is a studio and a lab that designs, builds and runs technology for anyone, in any domain: systems that answer, learn, create, immerse, secure and last, all of it managed end to end.
+
+## What this is
+
+Nanolize is a toolkit for keeping agent-written code lean and verifiable. The piece that prompted the fork is Nano Code2Video, at `nano-code2video/` in the tree. A standalone skill at `nano-code2video/skill/` guides one coding agent through procedural video work: Python scene code builds geometry, textures, lighting and cameras, sound is synced to the picture, and a renderer such as Blender turns the code into frames. A harness at `nano-code2video/harness/` coordinates several agents across build, lighting, shot review and render work on a cluster. The wider repository also carries `nano-skill/`, a general lean-coding skill, and `nanolize/`, the engine that rewrites an existing repository into a smaller one while checking the behaviours chosen for preservation. The production shape matters as much as the output: scene code and scene files stay inspectable and editable after a run, so a camera move, a material or a timing change starts from the recorded scene rather than from a flattened video file.
+
+## Story
+
+The fork records a change in where film work can start. A written brief becomes code, code becomes a scene, and the scene remains an asset that can be opened, audited and revised. That shape fits work where the mechanism has to sit inside the picture and where a short film needs several controlled variants rather than one opaque generation. We forked NVlabs/nanolize on Dec 28, 2026, on Ja's order in the OVIA GitHub lane, after the licence and the repository were read live. The fork claims nothing beyond curation and the evaluation recorded in our notes: nanolize is NVlabs' work under Apache 2.0, with third-party asset terms preserved as upstream states them.
+
+## What we hold it for
+
+- The standalone Nano Code2Video skill: a lean, renderer-aware route from a brief to editable scene code for short procedural films and motion pieces.
+- The harness design: role split across build, lighting, review and render sessions, with shot comparison before a full render counts.
+- A reference for OVIA media production: code-first scenes whose geometry, cameras and timing can be inspected line by line and revised without starting over.
+- A reference for Sibling Marketing film work: short concept films built as scenes, subject to the standing rules on real product, real logo, rights-cleared assets and the glance test before anything ships.
+- The nanolize rewrite pattern: smaller code with named behaviours preserved and checked, as a companion pattern for the skills library.
+
+---
+
+The upstream README follows, unchanged.
+
 <p align="center">
   <picture><source
     media="(max-width: 515px), (min-width: 768px) and (max-width: 811px)" srcset="docs/assets/readme/hero/banner-compact-v3.svg"><source
